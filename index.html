@@ -3,217 +3,216 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yash Thorat — Portfolio Dashboard</title>
+  <title>Yash Thorat — CS Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="dashboard">
-    <aside class="sidebar">
-      <div class="profile-box">
-        <div class="avatar" aria-hidden="true">YT</div>
-        <h1 class="name">Yash Thorat</h1>
-        <p class="subtitle">2nd Year CS Engineering Student</p>
-        <p class="college">Zeal College of Engineering &amp; Research, Pune</p>
-      </div>
-
-      <nav class="nav" aria-label="Dashboard navigation">
-        <a href="#overview" class="nav-link active">Overview</a>
-        <a href="#about" class="nav-link">About Me</a>
-        <a href="#education" class="nav-link">Education</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects / Internships</a>
-        <a href="#certifications" class="nav-link">Certifications / Achievements</a>
-        <a href="#contact" class="nav-link">Contact Information</a>
+  <header class="topnav">
+    <div class="topnav-inner">
+      <a href="#overview" class="brand">
+        <span class="brand-dot">YT</span>
+        <span>Yash Thorat</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#overview" class="nav-pill active">Overview</a>
+        <a href="#about" class="nav-pill">About</a>
+        <a href="#education" class="nav-pill">Education</a>
+        <a href="#skills" class="nav-pill">Skills</a>
+        <a href="#projects" class="nav-pill">Projects</a>
+        <a href="#certifications" class="nav-pill">Certifications</a>
+        <a href="#contact" class="nav-pill">Contact</a>
       </nav>
+      <a href="https://github.com/thoratyassh" target="_blank" rel="noopener noreferrer" class="cta-btn">
+        GitHub ↗
+      </a>
+    </div>
+  </header>
 
-      <div class="sidebar-footer">
-        <a href="https://github.com/thoratyassh" target="_blank" rel="noopener noreferrer" class="github-btn">
-          GitHub Profile
-        </a>
-      </div>
-    </aside>
-
-    <main class="main">
-      <header class="topbar" id="overview">
-        <div>
-          <h2>Portfolio Dashboard</h2>
-          <p class="muted">S.Y. B.Tech Computer Engineering • Division F • Roll No: CO2659</p>
+  <main class="container">
+    <section class="hero" id="overview">
+      <div class="hero-content">
+        <div class="hero-badges">
+          <span class="pill-light">S.Y. B.Tech Computer Engineering</span>
+          <span class="pill-light">Roll No: CO2659 • Div F</span>
         </div>
-        <span class="status-pill">Open to Internships &amp; Collaborations</span>
-      </header>
+        <h1>Hi, I'm Yash Thorat</h1>
+        <p class="hero-text">
+          Second-Year Computer Science Engineering student at
+          <strong>Zeal College of Engineering and Research, Pune</strong>.
+          Building clean web apps and practicing Data Structures &amp; Algorithms.
+        </p>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric">
+          <span class="metric-num">2nd</span>
+          <span class="metric-label">Year B.Tech</span>
+        </div>
+        <div class="metric">
+          <span class="metric-num">ZCOER</span>
+          <span class="metric-label">Pune</span>
+        </div>
+        <div class="metric">
+          <span class="metric-num">2+</span>
+          <span class="metric-label">Live Projects</span>
+        </div>
+      </div>
+    </section>
 
-      <section class="stats-grid" aria-label="Quick stats">
-        <article class="stat-card">
-          <span class="stat-label">Academic Year</span>
-          <strong class="stat-value">2nd Year</strong>
-          <span class="stat-note">S.Y. B.Tech Computer Engg.</span>
-        </article>
-        <article class="stat-card">
-          <span class="stat-label">College</span>
-          <strong class="stat-value">ZCOER</strong>
-          <span class="stat-note">Zeal College, Pune</span>
-        </article>
-        <article class="stat-card">
-          <span class="stat-label">Core Focus</span>
-          <strong class="stat-value">Web &amp; DSA</strong>
-          <span class="stat-note">Problem Solving</span>
-        </article>
-        <article class="stat-card">
-          <span class="stat-label">Repositories</span>
-          <strong class="stat-value">2+</strong>
-          <span class="stat-note">Hosted on GitHub</span>
-        </article>
+    <section class="bento-card" id="about">
+      <div class="section-head">
+        <span class="section-tag">01 • Profile</span>
+        <h2>About Me</h2>
+      </div>
+      <p class="body-copy">
+        I am <strong>Yash Thorat</strong>, a second-year Computer Engineering student at
+        <strong>Zeal College of Engineering and Research, Pune</strong>. I enjoy turning ideas
+        into clean, responsive web interfaces using HTML, CSS, and JavaScript, while strengthening
+        my problem-solving foundation with C++, Python, and Data Structures &amp; Algorithms.
+      </p>
+    </section>
+
+    <div class="two-col">
+      <section class="bento-card" id="education">
+        <div class="section-head">
+          <span class="section-tag">02 • Academics</span>
+          <h2>Education</h2>
+        </div>
+        <div class="edu-card">
+          <div>
+            <h3>B.Tech in Computer Engineering</h3>
+            <p class="sub">Zeal College of Engineering and Research, Pune</p>
+          </div>
+          <span class="status-badge">2nd Year • Pursuing</span>
+        </div>
+        <div class="sub-block">
+          <span class="mini-label">Core Coursework</span>
+          <div class="chip-wrap">
+            <span class="chip">Data Structures &amp; Algorithms</span>
+            <span class="chip">Object-Oriented Programming</span>
+            <span class="chip">Discrete Mathematics</span>
+            <span class="chip">Digital Literacy</span>
+          </div>
+        </div>
       </section>
 
-      <div class="content-grid">
-        <section class="card full-width" id="about">
-          <h3>About Me</h3>
-          <p class="body-text">
-            Hello! I'm <strong>Yash Thorat</strong>, a Second-Year Computer Science
-            Engineering student at <strong>Zeal College of Engineering and Research, Pune</strong>.
-            I am passionate about web development, software engineering, and solving algorithmic
-            challenges. I enjoy building clean, practical web applications and continuously
-            strengthening my core computer science skills.
-          </p>
-        </section>
-
-        <section class="card" id="education">
-          <h3>Education</h3>
-          <div class="edu-item">
-            <div>
-              <strong>S.Y. B.Tech in Computer Engineering</strong>
-              <p class="muted">Zeal College of Engineering and Research, Pune</p>
-            </div>
-            <span class="badge">Pursuing</span>
+      <section class="bento-card" id="skills">
+        <div class="section-head">
+          <span class="section-tag">03 • Toolkit</span>
+          <h2>Skills</h2>
+        </div>
+        <div class="sub-block">
+          <span class="mini-label">Web &amp; Programming</span>
+          <div class="chip-wrap">
+            <span class="chip accent-chip">HTML5</span>
+            <span class="chip accent-chip">CSS3</span>
+            <span class="chip accent-chip">JavaScript</span>
+            <span class="chip">C / C++</span>
+            <span class="chip">Python</span>
           </div>
-          <div class="coursework">
-            <span class="stat-label">Relevant Coursework</span>
-            <div class="skills-list">
-              <span class="skill-tag">Data Structures &amp; Algorithms</span>
-              <span class="skill-tag">Object-Oriented Programming</span>
-              <span class="skill-tag">Discrete Mathematics</span>
-              <span class="skill-tag">Digital Literacy</span>
-            </div>
+        </div>
+        <div class="sub-block">
+          <span class="mini-label">Developer Tools</span>
+          <div class="chip-wrap">
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">GitHub Pages</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">Problem Solving (DSA)</span>
           </div>
-        </section>
+        </div>
+      </section>
+    </div>
 
-        <section class="card" id="skills">
-          <h3>Skills</h3>
-          <div class="skill-group">
-            <span class="stat-label">Languages &amp; Web</span>
-            <div class="skills-list">
-              <span class="skill-tag">HTML5</span>
-              <span class="skill-tag">CSS3</span>
-              <span class="skill-tag">JavaScript</span>
-              <span class="skill-tag">C / C++</span>
-              <span class="skill-tag">Python</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <span class="stat-label">Tools &amp; Core</span>
-            <div class="skills-list">
-              <span class="skill-tag">Git &amp; GitHub</span>
-              <span class="skill-tag">GitHub Pages</span>
-              <span class="skill-tag">VS Code</span>
-              <span class="skill-tag">DSA</span>
-            </div>
-          </div>
-        </section>
-
-        <section class="card full-width" id="projects">
-          <h3>Projects / Internships</h3>
-          <div class="projects-grid">
-            <article class="project-card">
-              <div class="project-top">
-                <h4>TaskFlow — Study &amp; To-Do Planner</h4>
-                <span class="badge">HTML • CSS • JS</span>
-              </div>
-              <p class="body-text">
-                A minimalist study and task planner with priority tags, filter tabs,
-                dark/light mode, and automatic localStorage persistence.
-              </p>
-              <a href="https://github.com/thoratyassh/taskflow" target="_blank" rel="noopener noreferrer" class="project-link">
-                View on GitHub →
-              </a>
-            </article>
-
-            <article class="project-card">
-              <div class="project-top">
-                <h4>Portfolio Dashboard</h4>
-                <span class="badge">HTML • CSS</span>
-              </div>
-              <p class="body-text">
-                A clean, static dashboard-style personal portfolio hosted on GitHub Pages
-                showcasing education, skills, projects, and achievements.
-              </p>
-              <a href="https://github.com/thoratyassh/portfolio" target="_blank" rel="noopener noreferrer" class="project-link">
-                View on GitHub →
-              </a>
-            </article>
-
-            <article class="project-card">
-              <div class="project-top">
-                <h4>Internship &amp; Training</h4>
-                <span class="badge">Seeking Opportunities</span>
-              </div>
-              <p class="body-text">
-                Actively preparing for Software Development &amp; Web Engineering internships
-                through hands-on GitHub projects and DSA practice.
-              </p>
-              <span class="muted">Available for Summer 2027</span>
-            </article>
-          </div>
-        </section>
-
-        <section class="card full-width" id="certifications">
-          <h3>Certifications / Achievements</h3>
-          <div class="projects-grid">
-            <article class="project-card">
-              <div class="project-top">
-                <h4>Web Development &amp; GitHub Deployment</h4>
-                <span class="badge">Completed</span>
-              </div>
-              <p class="body-text">
-                Designed, built, and published responsive static web applications using HTML,
-                CSS, JavaScript, and GitHub Pages.
-              </p>
-            </article>
-            <article class="project-card">
-              <div class="project-top">
-                <h4>DSA &amp; Problem Solving</h4>
-                <span class="badge">Ongoing</span>
-              </div>
-              <p class="body-text">
-                Consistently solving Data Structures and Algorithms problems in C++ and Python
-                to strengthen core computer science skills.
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section class="card full-width" id="contact">
-          <h3>Contact Information</h3>
-          <div class="contact-row">
-            <div class="contact-item">
-              <span class="stat-label">GitHub</span>
-              <a href="https://github.com/thoratyassh" target="_blank" rel="noopener noreferrer">
-                github.com/thoratyassh
-              </a>
-            </div>
-            <div class="contact-item">
-              <span class="stat-label">Live Portfolio</span>
-              <a href="https://thoratyassh.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
-                thoratyassh.github.io/portfolio
-              </a>
-            </div>
-            <div class="contact-item">
-              <span class="stat-label">Location</span>
-              <span>Pune, Maharashtra, India</span>
-            </div>
-          </div>
-        </section>
+    <section class="bento-card" id="projects">
+      <div class="section-head">
+        <span class="section-tag">04 • Work</span>
+        <h2>Projects / Internships</h2>
       </div>
-    </main>
-  </div>
+      <div class="three-col">
+        <article class="item-tile">
+          <span class="tile-kicker">Web App</span>
+          <h3>TaskFlow — Study &amp; To-Do Planner</h3>
+          <p class="body-copy">
+            Minimalist study planner with High/Medium/Low priority tags, status filters,
+            dark/light mode, and localStorage persistence.
+          </p>
+          <a href="https://github.com/thoratyassh/taskflow" target="_blank" rel="noopener noreferrer" class="tile-link">
+            Repository →
+          </a>
+        </article>
+
+        <article class="item-tile">
+          <span class="tile-kicker">Portfolio</span>
+          <h3>Personal Portfolio Dashboard</h3>
+          <p class="body-copy">
+            Responsive Bento-grid portfolio built with pure HTML and CSS and deployed on
+            GitHub Pages.
+          </p>
+          <a href="https://github.com/thoratyassh/portfolio" target="_blank" rel="noopener noreferrer" class="tile-link">
+            Repository →
+          </a>
+        </article>
+
+        <article class="item-tile">
+          <span class="tile-kicker">Internship</span>
+          <h3>Software Engineering Intern</h3>
+          <p class="body-copy">
+            Open to Summer 2027 internships in Web Development and Software Engineering.
+            Building real-world projects and practicing DSA.
+          </p>
+          <span class="tile-muted">Open to Opportunities</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="bento-card" id="certifications">
+      <div class="section-head">
+        <span class="section-tag">05 • Milestones</span>
+        <h2>Certifications / Achievements</h2>
+      </div>
+      <div class="two-col">
+        <article class="item-tile">
+          <span class="tile-kicker">Completed</span>
+          <h3>Web Development &amp; GitHub Pages</h3>
+          <p class="body-copy">
+            Built and deployed responsive static web applications using HTML5, CSS3,
+            JavaScript, and GitHub Pages.
+          </p>
+        </article>
+        <article class="item-tile">
+          <span class="tile-kicker">Ongoing</span>
+          <h3>Data Structures &amp; Algorithms</h3>
+          <p class="body-copy">
+            Actively practicing algorithmic problem solving in C++ and Python to build
+            strong computer science fundamentals.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bento-card" id="contact">
+      <div class="section-head">
+        <span class="section-tag">06 • Connect</span>
+        <h2>Contact Information</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <span class="mini-label">GitHub Profile</span>
+          <a href="https://github.com/thoratyassh" target="_blank" rel="noopener noreferrer">
+            github.com/thoratyassh
+          </a>
+        </div>
+        <div class="contact-box">
+          <span class="mini-label">Live Portfolio</span>
+          <a href="https://thoratyassh.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+            thoratyassh.github.io/portfolio
+          </a>
+        </div>
+        <div class="contact-box">
+          <span class="mini-label">Institution</span>
+          <span>Zeal College of Engineering &amp; Research, Pune</span>
+        </div>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
